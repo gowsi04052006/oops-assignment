@@ -1,0 +1,70 @@
+OOPS 
+********
+
+ass Employee {
+
+    // Attributes
+    int empId;
+    String empName;
+    String empDep;
+    double empSal;
+
+    // Method with parameter
+    String assignTask(String empRole) {
+
+        if (empRole.equalsIgnoreCase("Developer")) {
+            return "Develop Software";
+        } else if (empRole.equalsIgnoreCase("Tester")) {
+            return "Test the Application";
+        } else if (empRole.equalsIgnoreCase("Manager")) {
+            return "Manage the Team";
+        } else {
+            return "General Office Work";
+        }
+    }
+
+    // Method without parameter
+    String doTask() {
+        return "Task Completed Successfully";
+    }
+}
+
+public class EmployeeMain {
+
+    public static void main(String[] args) {
+
+        // Create object
+        Employee emp = new
+employee();
+// Assign values
+        emp.empId = 101;
+        emp.empName = "Gowsi";
+        emp.empDep = "Automation Testing";
+        emp.empSal = 35000;
+
+        // Print employee details
+        System.out.println("Employee ID : " + emp.empId);
+        System.out.println("Employee Name : " + emp.empName);
+        System.out.println("Department : " + emp.empDep);
+        System.out.println("Salary : " + emp.empSal);
+
+        // Call methods
+        System.out.println("Assigned Task : " + emp.assignTask("Tester"));
+        System.out.println("Task Status : " + emp.doTask());
+    }
+}
+
+-----------------------------------------------
+OUTPUT                                      |
+*******                                     |
+Employee ID : 101                           |
+Employee Name : Gowsi                       |
+Department : Automation Testing             |  
+Salary : 35000.0                            | 
+Assigned Task : Test the Application        |
+Task Status : Task Completed Successfully   |
+-----------------------------------------------
+
+
+
+
